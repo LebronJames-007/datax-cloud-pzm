@@ -9,6 +9,32 @@
   <version>2.0.0</version>
   <packaging>pom</packaging>
 
+
+  <repositories>
+    <repository>
+      <id>central</id>
+      <url>https://repo.maven.apache.org/maven2</url>
+    </repository>
+    <repository>
+      <id>jaspersoft-third-party</id>
+      <url>https://jaspersoft.jfrog.io/jaspersoft/third-party-ce-artifacts/</url>
+    </repository>
+    <repository>
+      <id>jr-ce-releases</id>
+      <url>https://jaspersoft.jfrog.io/jaspersoft/jr-ce-releases/</url>
+    </repository>
+    <repository>
+      <id>aspose-releases</id>
+      <url>https://repository.aspose.com/repo/</url>
+      <releases>
+        <enabled>true</enabled>
+      </releases>
+      <snapshots>
+        <enabled>false</enabled>
+      </snapshots>
+    </repository>
+  </repositories>
+
   <name>datax-cloud</name>
   <description>云数据管理平台</description>
 
