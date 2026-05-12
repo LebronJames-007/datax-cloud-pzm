@@ -1,17 +1,37 @@
 // sidebar
-$menuText:#bfcbd9;
-$menuActiveText:#409EFF;
-$subMenuActiveText:#f4f4f5; //https://github.com/ElemeFE/element/issues/12951
+//$menuText:#bfcbd9;
+//$menuActiveText:#409EFF;
+//$subMenuActiveText:#f4f4f5;
+//
+//$menuBg:#304156;
+//$menuHover:#263445;
+//
+//$subMenuBg:#1f2d3d;
+//$subMenuHover:#001528;
+//
+//$sideBarWidth: 210px;
+//$topBarHeight: 56px;
+//$contentHeight: calc(100vh - 56px);
+// sidebar（浅色科技风）
 
-$menuBg:#304156;
-$menuHover:#263445;
+$menuText: #303133;            // 主文字深灰
+$menuActiveText: #409EFF;      // 主色蓝
+$subMenuActiveText: #409EFF;
 
-$subMenuBg:#1f2d3d;
-$subMenuHover:#001528;
+$menuBg: #ffffff;              // 白色背景
+$menuHover: #f5f7fa;           // 浅灰 hover
+
+$subMenuBg: #ffffff;
+$subMenuHover: #ecf5ff;        // 淡蓝 hover
 
 $sideBarWidth: 210px;
 $topBarHeight: 56px;
 $contentHeight: calc(100vh - 56px);
+.el-menu-item.is-active {
+  background-color: rgba(64, 158, 255, 0.12) !important;
+  //border-right: 3px solid #409EFF;
+  color: #ffffff !important;
+}
 
 // the :export directive is the magic sauce for webpack
 // https://www.bluematador.com/blog/how-to-share-variables-between-js-and-sass

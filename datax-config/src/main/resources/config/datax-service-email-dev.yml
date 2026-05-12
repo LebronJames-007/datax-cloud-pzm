@@ -13,7 +13,7 @@ spring:
     properties.mail.smtp.ssl.enable: true
   redis:
     database: 1
-    host: 192.168.248.130
+    host: 127.0.0.1
     port: 6379
     password: 1234@abcd   # 密码（默认为空）
     timeout: 6000ms       # 连接超时时长（毫秒）
@@ -29,7 +29,7 @@ spring:
       datasource:
         mysql:
           driver-class-name: com.p6spy.engine.spy.P6SpyDriver
-          url: jdbc:p6spy:mysql://192.168.248.130:3306/data_cloud?useUnicode=true&characterEncoding=utf-8&zeroDateTimeBehavior=convertToNull&useSSL=true&serverTimezone=GMT%2B8
+          url: jdbc:p6spy:mysql://127.0.0.1:3306/data_cloud?useUnicode=true&characterEncoding=utf-8&zeroDateTimeBehavior=convertToNull&useSSL=true&serverTimezone=GMT%2B8
           username: root
           password: 1234@abcd
 

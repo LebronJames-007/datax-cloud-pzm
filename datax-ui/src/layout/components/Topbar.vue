@@ -1,6 +1,6 @@
 <template>
   <div class="top-nav">
-    <div class="log">智数通</div>
+    <div class="logo"><img src="@/assets/images/logo.png" width="150"></div>
     <el-menu
       :active-text-color="variables.menuActiveText"
       :default-active="activeMenu"

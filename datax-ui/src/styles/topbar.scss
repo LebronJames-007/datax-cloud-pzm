@@ -1,9 +1,18 @@
+.logo img{
+  margin: 8px 0px 0px 0px;
+  filter:
+    drop-shadow(0 0 6px rgba(255, 255, 255, 1))
+    drop-shadow(0 0 14px rgba(255, 255, 255, 1));
+}
 .top-nav {
     width: 100%;
-    background-color: #0086f1;
+    //background-color: #0086f1;
+    background-color: #0b78e3;
+
     position: fixed;
     top: 0;
     left: 0;
+    margin: -2px;
     z-index: 1001;
     overflow: hidden;
 
@@ -15,21 +24,38 @@
       color: #fff;
       float: left;
     }
-
+  .logo {
+    padding: 0 20px;
+    line-height: 10px;
+    font-size: 24px;
+    font-weight: bold;
+    color: #fff;
+    float: left;
+  }
+  .logo img{
+    margin: 8px 0px 0px 0px;
+    filter:
+      drop-shadow(0 0 6px rgba(255, 255, 255, 1))
+      drop-shadow(0 0 14px rgba(255, 255, 255, 1));
+  }
     .el-menu {
       float: left;
       border: none!important;
-      background-color: #0086f1;
+      //background-color: #0086f1;
+      background-color: #0b78e3;
+      font-weight: bold;
 
       .nav-item {
         display: inline-block;
         .el-menu-item {
           color: #fff;
           &:hover {
-            background-color: mix(#000, #0086f1, 10%) !important;
+            //background-color: mix(#000, #0086f1, 10%) !important;
+            background-color: mix(#000, #0b78e3, 10%) !important;
           }
           &:focus {
-            background-color: mix(#000, #0086f1, 10%) !important;
+            //background-color: mix(#000, #0086f1, 10%) !important;
+            background-color: mix(#000, #0b78e3, 10%) !important;
           }
         }
       }

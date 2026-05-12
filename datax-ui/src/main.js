@@ -21,7 +21,6 @@ import flowPerms from '@/directive/flow'
 import { getDicts } from '@/api/system/dict'
 import { getConfigKey } from '@/api/system/config'
 import { selectDictLabel } from '@/utils/data-process'
-
 Vue.prototype.getDicts = getDicts
 Vue.prototype.getConfigKey = getConfigKey
 Vue.prototype.selectDictLabel = selectDictLabel

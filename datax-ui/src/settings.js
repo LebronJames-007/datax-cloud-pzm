@@ -1,6 +1,6 @@
 module.exports = {
 
-  title: 'datax-ui',
+  title: '智慧宝鸡|数据治理',
 
   /**
    * @type {boolean} true | false
@@ -12,5 +12,7 @@ module.exports = {
    * @type {boolean} true | false
    * @description Whether show the logo in sidebar
    */
-  sidebarLogo: false
+  sidebarLogo: false,
+  showSettings: true,
+  theme: '#42b983'
 }

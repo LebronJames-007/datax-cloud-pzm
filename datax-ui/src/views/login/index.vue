@@ -2,7 +2,7 @@
   <div class="login-container" :style="'background-image:url('+ background +');'">
     <el-form ref="loginForm" :model="loginForm" :rules="loginRules" class="login-form" auto-complete="on" label-position="left">
       <div class="title-container">
-        <h3 class="title">智数通</h3>
+        <div class="logo"><img src="@/assets/images/logo.png" width="150"></div>
       </div>
       <el-form-item prop="username">
         <el-input v-model="loginForm.username" type="text" auto-complete="off" placeholder="账号">
